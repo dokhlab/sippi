@@ -137,7 +137,7 @@ python scripts/evaluate.py --benchmarks
 
 ## Model weights
 
-`model/sippi_ensemble.pt` and `model/model_config.yaml` are bundled directly in this repository and archived identically on Zenodo.
+`model/sippi_ensemble.pt` and `model/model_config.yaml` are bundled directly in this repository and archived identically on Zenodo (https://doi.org/10.5281/zenodo.25723236).
 
 | Property | Value |
 |---|---|
