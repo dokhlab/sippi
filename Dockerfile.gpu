@@ -1,0 +1,22 @@
+FROM nvidia/cuda:12.1.1-runtime-ubuntu22.04
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    python3.10 python3-pip dssp git curl ca-certificates && \
+    ln -sf /usr/bin/python3.10 /usr/bin/python && \
+    rm -rf /var/lib/apt/lists/* && \
+    mkdssp --version
+
+ENV TORCH_HOME=/cache/torch \
+    HF_HOME=/cache/hf \
+    PYTHONPATH=/opt/sippi \
+    PYTHONUNBUFFERED=1
+
+WORKDIR /opt/sippi
+COPY requirements.txt .
+RUN pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cu121 torch==2.5.1 && \
+    pip install --no-cache-dir -r requirements.txt
+
+COPY . .
+RUN python -m compileall -q sippi scripts tests && \
+    python scripts/get_data.py --verify && \
+    pytest -q

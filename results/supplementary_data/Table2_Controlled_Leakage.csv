@@ -1,0 +1,4 @@
+Test Split,Exact PDB Overlap (Filtered vs Control),Homology-Filtered R [95% CI],Unfiltered Control R [95% CI],Delta R (Unfiltered - Filtered),Filtered MAE (kcal/mol),Unfiltered MAE (kcal/mol),Williams t (p-value),Size-Matched Branch 1 R / MAE
+S34 (n = 34),0% vs 0%,"0.644 [0.42, 0.80]","0.628 [0.38, 0.80]",-0.016,1.38,1.39,-0.39 (p = 0.701),0.548 / 1.51
+S90 (n = 89),0% vs 100%,"0.601 [0.48, 0.71]","0.787 [0.69, 0.87]",+0.186,1.55,1.17,6.41 (p = 7.49e-09),0.865 / 0.90
+S79 (n = 76),0% vs 100%,"0.696 [0.59, 0.79]","0.810 [0.70, 0.89]",+0.113,1.61,1.30,5.06 (p = 3.04e-06),0.898 / 1.03

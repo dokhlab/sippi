@@ -1,0 +1,13 @@
+Model Variant,Stage,Val (n = 229) R,Val MAE,S34 R,S34 MAE,S90 R,S90 MAE,S79 R,S79 MAE,Test Mean R,Test Mean MAE
+"SIPPI (Branch 1 + Branch 2, ours)",Val-locked,0.602,1.55,0.644,1.38,0.601,1.55,0.696,1.61,0.647,1.51
+"Branch 1 (3D GNN, ESM-2 650M)",Val-locked,0.584,1.55,0.632,1.39,0.587,1.60,0.670,1.63,0.629,1.54
+"Branch 2 (Cross-Attn, ESM-C 600M)",Val-locked,0.584,1.60,0.622,1.48,0.567,1.63,0.682,1.65,0.624,1.58
+3D GNN (ESM-C 600M),Val-locked,0.576,1.59,0.567,1.48,0.564,1.58,0.669,1.67,0.600,1.58
+PLM-Only Dual (structure-free control),Control,0.582,1.55,0.522,1.48,0.552,1.65,0.630,1.64,0.568,1.59
+PLM-Only ESM-2 650M (structure-free),Control,0.561,1.59,0.546,1.42,0.571,1.67,0.571,1.76,0.563,1.62
+PLM-Only ESM-C 600M (structure-free),Control,0.573,1.58,0.467,1.59,0.490,1.71,0.632,1.64,0.530,1.65
+Branch 1 (zeroed 3D node features),Control,--,--,0.596,1.60,0.571,2.00,0.660,1.91,0.609,1.84
+Three-way ensemble (+ESM-2 3B GNN),Post-hoc,--,--,0.655,1.37,0.584,1.59,0.696,1.61,0.645,1.53
+3D GNN + interfacial chemistry features,Post-hoc,--,--,0.581,1.49,0.581,1.61,0.668,1.59,0.610,1.56
+3D GNN (ESM-2 3B),Post-hoc,--,--,0.632,1.38,0.517,1.72,0.650,1.68,0.600,1.59
+Cross-Attn (ESM-2 650M),Post-hoc,--,--,0.511,1.63,0.554,1.66,0.661,1.62,0.575,1.64

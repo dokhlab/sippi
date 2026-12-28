@@ -1,0 +1,18 @@
+Predictor,Model Class,S34 Overlap,Pearson R [95% CI],Spearman rho,MAE (kcal/mol),RMSE (kcal/mol),Evaluation Source
+SIPPI,Structure + Dual Language Model,0%,"0.644 [0.42, 0.80]",0.591,1.38,1.66,Direct eval
+"SIPPI Branch 1 (3D GNN, ESM-2)",Structure + ESM-2 650M,0%,"0.632 [0.40, 0.80]",0.570,1.39,1.68,Direct eval
+"SIPPI Branch 2 (Cross-Attn, ESM-C)",Structure + ESM-C 600M,0%,"0.622 [0.38, 0.79]",0.554,1.48,1.72,Direct eval
+CrossAffinity,Sequence Language Model,0%,"0.556 [0.27, 0.75] (direct 0.575)",--,1.50,1.88,Published S34 / Direct
+PLM-Only Dual (control),Sequence-only ESM-2 + ESM-C,0%,0.522,0.500,1.48,1.87,Direct eval
+PPAP,Structure + ESM-2 3B Attention,Unaudited,0.492,--,--,--,Direct eval
+PPI-Graphomer,Structure + Language Model GNN,0%,"0.488 [0.18, 0.74]",0.517,1.51,1.89,Direct eval
+PRODIGY (published S34),Physics / contacts,--,"0.451 [0.13, 0.68]",--,1.97,2.38,Published S34
+DeepRank-GNN-ESM,Structure + ESM-2 GNN,0%,"0.391 [0.06, 0.64]",--,2.02,2.52,Published S34
+AlphaFold 3 (published calibrated ipTM),Co-folding confidence,--,"0.382 [0.05, 0.64]",--,2.21,2.75,Published S34
+ProAffinity-GNN,Structure + ESM-2 GNN,0%,0.260,--,1.91,--,Direct eval
+ProBAN,3D Voxel CNN,0%,"0.225 [-0.08, 0.53]",0.241,3.19,3.93,Direct eval
+PPA-Pred2,Sequence ML,--,"0.207 [-0.14, 0.51]",--,2.30,2.86,Published S34
+AAIN Predictor,Structure / interface ML,0%,0.189,--,2.24,--,Direct eval
+PRODIGY (direct eval),Physics / contacts,--,0.138,--,--,--,Direct eval
+AlphaFold 3 (direct uncalibrated -ipTM),Co-folding confidence,--,0.040 (p = 0.821),-0.026,--,--,Direct eval (v3.0.5)
+Constant-Mean Baseline,Trivial benchmark mean,--,0.000,--,1.73,2.16,Direct eval

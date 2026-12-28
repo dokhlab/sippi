@@ -1,0 +1,33 @@
+train_csv: data/splits/sippi_clean_train_val.csv
+cache_dir: cache
+output_dir: runs/sippi_repro
+
+split_seed: 0
+val_fraction: 0.10
+deterministic_strict: true
+use_cuda: true
+
+seeds: [0, 1, 2, 100, 101, 102, 200, 201, 202, 300, 301, 302, 400, 401, 402]
+epochs: 120
+early_stopping_patience: 20
+top_k_soup: 3
+batch_size: 16
+lr: 0.001
+weight_decay: 0.02
+huber_delta: 1.0
+grad_clip: 5.0
+
+branch1:
+  d: 32
+  n_layers: 3
+  dropout: 0.1
+  esm_dim: 1280
+
+branch2:
+  d: 32
+  n_layers: 3
+  dropout: 0.1
+  esm_dim: 1152
+  d_attn: 64
+  n_heads: 4
+  attn_dropout: 0.25

@@ -1,0 +1,6 @@
+predictor,n_common,pearson_r,spearman_rho,mae,rmse
+SIPPI,174,0.3452,0.2828,1.5593,2.0171
+ProAffinity-GNN,174,0.3338,0.3139,1.7407,2.2135
+AAIN Predictor,174,0.3196,0.2761,2.054,2.5682
+PPI-Graphomer,174,0.2971,0.2144,1.6254,2.0546
+ProBAN,174,0.2914,0.2647,2.6306,3.1298

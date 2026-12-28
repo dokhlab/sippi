@@ -1,0 +1,149 @@
+{
+  "val_fit": {
+    "n": 229,
+    "slope_a": 0.9333,
+    "intercept_b": -0.7718,
+    "val_res_slope_raw": -0.612,
+    "val_res_slope_cal": -0.638
+  },
+  "E181": {
+    "n": 181,
+    "raw_mae": 1.554,
+    "cal_mae": 1.559,
+    "raw_rmse": 2.014,
+    "cal_rmse": 2.011,
+    "raw_res_slope": -0.815,
+    "cal_res_slope": -0.827,
+    "raw_pred_span": [
+      -13.61,
+      -7.12
+    ],
+    "cal_pred_span": [
+      -13.47,
+      -7.42
+    ]
+  },
+  "P34": {
+    "n": 34,
+    "raw_mae": 1.511,
+    "cal_mae": 1.543,
+    "raw_rmse": 1.817,
+    "cal_rmse": 1.825,
+    "raw_res_slope": -0.701,
+    "cal_res_slope": -0.721,
+    "raw_pred_span": [
+      -12.72,
+      -7.4
+    ],
+    "cal_pred_span": [
+      -12.65,
+      -7.67
+    ]
+  },
+  "P33_primary": {
+    "n": 33,
+    "pearson_r": 0.4326,
+    "pearson_r_ci95": [
+      0.138,
+      0.675
+    ],
+    "spearman_rho": 0.5015,
+    "mae": 1.502,
+    "rmse": 1.819,
+    "train_mean_baseline_mae": 1.626
+  },
+  "composite_3bench_p33_n248_primary": {
+    "description": "Primary V5/V6 three-benchmark composite (S34 n=34, E181 n=181, P33 n=33; total n=248; matches Table4_Cross_Benchmark_Summary.csv)",
+    "SIPPI": {
+      "fisher_z": 0.4864,
+      "fisher_z_ci95": [
+        0.357,
+        0.609
+      ],
+      "n_weighted_r": 0.402,
+      "n_weighted_ci95": [
+        0.28,
+        0.515
+      ],
+      "n_weighted_mae": 1.523,
+      "train_mean_baseline_mae": 1.7
+    }
+  },
+  "composite_3bench_lt30_n243_primary": {
+    "description": "Complex-level <30% sequence-novel composite (S34 <30% n=29, E181 n=181, P33 n=33; total n=243; matches Abstract and Table4)",
+    "SIPPI": {
+      "fisher_z": 0.4508,
+      "fisher_z_ci95": [
+        0.307,
+        0.586
+      ],
+      "n_weighted_r": 0.387,
+      "pooled_r": 0.406,
+      "n_weighted_mae": 1.519,
+      "train_mean_baseline_mae": 1.681
+    }
+  },
+  "composite_3bench_ci95_p34_sensitivity": {
+    "SIPPI": {
+      "fisher_z": 0.4908,
+      "fisher_z_ci95": [
+        0.351,
+        0.612
+      ],
+      "n_weighted_r": 0.404,
+      "n_weighted_ci95": [
+        0.294,
+        0.502
+      ]
+    },
+    "PPI-Graphomer": {
+      "fisher_z": 0.4158,
+      "fisher_z_ci95": [
+        0.263,
+        0.546
+      ],
+      "n_weighted_r": 0.3566,
+      "n_weighted_ci95": [
+        0.238,
+        0.457
+      ]
+    },
+    "ProAffinity-GNN": {
+      "fisher_z": 0.3213,
+      "fisher_z_ci95": [
+        0.153,
+        0.471
+      ],
+      "n_weighted_r": 0.3348,
+      "n_weighted_ci95": [
+        0.215,
+        0.441
+      ]
+    },
+    "ProBAN": {
+      "fisher_z": 0.2177,
+      "fisher_z_ci95": [
+        0.046,
+        0.379
+      ],
+      "n_weighted_r": 0.2539,
+      "n_weighted_ci95": [
+        0.13,
+        0.368
+      ]
+    },
+    "AAIN": {
+      "fisher_z": 0.2,
+      "fisher_z_ci95": [
+        0.028,
+        0.357
+      ],
+      "n_weighted_r": 0.2694,
+      "n_weighted_ci95": [
+        0.147,
+        0.379
+      ]
+    }
+  },
+  "composite_3bench_ci95_p34_sensitivity_note": "Sensitivity-only V4 composite (S34 n=34, E181 n=181, P34 n=34; total n=249) computed from unrounded per-complex bootstrap replicates prior to excluding two-site 2:1 PDB 9FJG; use composite_3bench_p33_n248_primary and composite_3bench_lt30_n243_primary for the primary V5/V6 manuscript tables."
+}

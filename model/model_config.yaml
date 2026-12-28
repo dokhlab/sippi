@@ -1,0 +1,35 @@
+format: sippi-ensemble-v1
+ensemble_weights: model/sippi_ensemble.pt
+combination: equal_weight_mean
+n_branch1_models: 15
+n_branch2_models: 15
+
+branch1:
+  architecture: SIPPINet
+  plm: esm2_t33_650M_UR50D
+  esm_dim: 1280
+  d: 32
+  n_layers: 3
+  use_spatial: true
+  use_bipartite: false
+  use_chem: false
+  use_hier: false
+  dropout: 0.1
+
+branch2:
+  architecture: SIPPICrossAttn3D
+  plm: esmc_600m
+  esm_dim: 1152
+  d: 32
+  n_layers: 3
+  d_attn: 64
+  n_heads: 4
+  dropout: 0.1
+  attn_dropout: 0.25
+
+graph:
+  interface_cutoff_angstrom: 5.0
+  shell_cutoff_angstrom: 8.0
+  spatial_radius_angstrom: 10.0
+  bipartite_cutoff_angstrom: 8.0
+  node_features: 58

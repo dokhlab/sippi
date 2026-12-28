@@ -1,0 +1,9 @@
+Split,Size,Exp. dG Mean / SD (kcal/mol),Const-Mean MAE,Leakage Guarantee,Role in Study
+Training (Homology-Filtered),"2,186 PDBs (2,898 str.)",--,--,0% PDB overlap with Val and all tests,Model weight optimization (15 seeds)
+Held-Out Validation,229 PDBs (311 str.),--,--,"0% PDB overlap, 65.1% (149/229) <30% complex id.","Early stopping, top-3 soup, and final SIPPI selection"
+Internal Test S34,34 PDBs,-9.82 / 2.19,1.73,"0% PDB overlap, 85.3% (29/34) <30% complex id.",Held-out locked-model evaluation
+Internal Test S90,89 PDBs (dedup. from 90),-9.30 / 2.61,2.02,"0% PDB overlap, 77.5% (69/89) <30% complex id.",Locked-model evaluation and leakage control
+Internal Test S79,76 PDBs (99 str.),-9.95 / 2.82,2.30,"0% PDB overlap, 69.7% (53/76) <30% complex id.",Locked-model evaluation and leakage control
+External Test E181,"181 PDBs (3 DBs, <30%)",-10.33 / 2.10,1.66,"0% PDB overlap, 100% <30% complex id. (10/181 single-partner <30%)",Cross-database non-overlapping benchmark
+External ATLAS (separate),13 PDBs (TCR-pMHC),-6.39 / 0.96,0.78,"0% exact PDB overlap, >=30% complex id. (TCR-pMHC framework)",Separate homologous external evaluation
+Prospective Test P34 (2024-2026),34 PDBs (100% <30%),-9.55 / 1.89,1.53,"0% PDB overlap globally, no MMseqs2 hit >20% on dissimilar partner (9/34 single-partner <30%)",Primary blind prospective benchmark (P37 sensitivity in Table S6)

@@ -1,0 +1,7 @@
+Split,N,Exact_PDB_Overlap,Complex_lt30,SIPPI_R_All,SIPPI_MAE_All,SIPPI_R_lt30,SIPPI_MAE_lt30
+"Validation (vs Train 2,186)",229,0%,149/229 (65.1%),0.602,1.55,0.539,1.62
+"Internal S34 (vs Corpus 2,415)",34,0%,29/34 (85.3%),0.644,1.38,0.556,1.32
+"Internal S90 (vs Corpus 2,415)",89,0%,69/89 (77.5%),0.601,1.55,0.603,1.45
+"Internal S79 (vs Corpus 2,415)",76,0%,53/76 (69.7%),0.696,1.61,0.735,1.46
+"External UNI194 (vs Corpus 2,415)",194,0%,181/194 (93.3%),0.518,1.51,0.351,1.55
+"Prospective GOLD37 (vs Corpus 2,415)",37,0%,34/37 (91.9%),0.42,1.5,0.446,1.51
